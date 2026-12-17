@@ -43,7 +43,10 @@ if(websiteSchema){try{const schema=JSON.parse(websiteSchema[1]);check(schema['@t
 const studio=read('assets/veltaro-studio.css');
 for(const path of ['privacy.html','terms.html'])check(home.includes('href="'+path+'"'),'homepage legal link '+path);
 for(const path of ['collaborate.html','early-interest.html','labs.html'])check(existsSync(resolve(root,path)),'retained research route '+path);
-check(!/href="(?:v1|labs)\.html"/.test(home),'focused corporate homepage');
+for(const route of ['labs.html','v1.html','research-hub.html','investors.html','collaborate.html'])check(home.includes('href="'+route+'"'),'homepage direct program or inquiry route '+route);
+check(home.includes('src="assets/v1-concept.svg"'),'original V1 concept art');
+check(home.includes('Architecture not selected'),'concept image limitation');
+check(home.includes('id="programs"'),'programs section');
 check(/<main\b[^>]*id=["']main["']/.test(home),'semantic main landmark');
 check(/class=["']skip["'][^>]*href=["']#main["']/.test(home),'keyboard skip link');
 check(studio.includes('prefers-reduced-motion:reduce'),'reduced motion preference');
