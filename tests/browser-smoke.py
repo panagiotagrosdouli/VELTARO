@@ -26,7 +26,15 @@ try:
     results.append({"page":file.name,"width":width,"http":response.status})
   page.goto(f"http://127.0.0.1:{port}/")
   page.click('#startup-language');assert page.locator('html').get_attribute('lang')=='el'
-  page.locator('.corporate-nav summary').click();assert page.locator('.dropdown').is_visible()
+  page.reload();assert page.locator('html').get_attribute('lang')=='el'
+  page.click('#startup-language');assert page.locator('html').get_attribute('lang')=='en'
+  assert page.locator('#programs a[href="labs.html"]').is_visible()
+  assert page.locator('#programs a[href="v1.html"]').is_visible()
+  page.set_viewport_size({"width":390,"height":850});page.locator('.vt-menu').click()
+  assert page.locator('.vt-menu').get_attribute('aria-expanded')=='true'
+  assert page.locator('.vt-nav').is_visible()
+  page.keyboard.press('Escape');assert not page.locator('.vt-nav').is_visible()
+  page.set_viewport_size({"width":1440,"height":1000})
   page.goto(f"http://127.0.0.1:{port}/about.html");page.click('#locale');assert page.locator('#greek').is_visible()
   page.goto(f"http://127.0.0.1:{port}/labs-workspace.html");page.fill('#question','What public evidence supports mobility assumptions?');page.check('#local-consent');page.locator('#intake button').click();assert 'NOT submitted' in page.locator('#workspace-status').inner_text();page.fill('#source-url','https://www.easa.europa.eu/');page.fill('#finding','<script>bad()</script> Evidence finding');page.click('#add-source');assert '<script>' in page.locator('#evidence-list').inner_text()
   for button in ['#export-json','#export-report']:
