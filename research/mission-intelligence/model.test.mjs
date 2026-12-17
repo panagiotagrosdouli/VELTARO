@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {compareMission} from './model.mjs';
+const a={name:'Synthetic road + sea',timeMinutes:[{low:30,high:50},{low:50,high:80}],costEUR:[{low:20,high:30},{low:10,high:25}],evidence:{}};
+const run=(deadlineMinutes,alternatives=[a])=>compareMission({deadlineMinutes,alternatives});
+assert.deepEqual(run(100)[0].timeMinutes,{low:80,high:130});
+assert.deepEqual(run(100)[0].costEUR,{low:30,high:55});
+assert.equal(run(100)[0].deadlineEnvelope,'uncertain');
+assert.equal(run(130)[0].deadlineEnvelope,'within assumed range');
+assert.equal(run(79)[0].deadlineEnvelope,'outside assumed range');
+assert.equal(run(100)[0].missingEvidence.length,5);
+assert.equal(run(100,[{...a,evidence:{cost:'reviewed',time:'reviewed',operator:'reviewed',legal:'reviewed',safety:'reviewed'}}])[0].operationalStatus,'NOT AUTHORIZED BY THIS MODEL');
+assert.throws(()=>run(0));assert.throws(()=>run(100,[{...a,costEUR:[{low:20,high:10}]}]));
+assert.throws(()=>run(100,[{...a,timeMinutes:[]}]));
+console.log('PASS synthetic mission comparison model');
