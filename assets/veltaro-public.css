@@ -1,0 +1,19 @@
+/* Shared public-page visual language. Form and legal contents remain unchanged. */
+:root{color-scheme:dark;--bg:#10151d;--gold:#dfc398;--ink:#f3f5f5;--muted:#b8c4c9;--line:#36424c;--border:#36424c}
+*{box-sizing:border-box}
+body.vt-public{background:#10151d;color:#f3f5f5;font:17px/1.7 Arial,system-ui,sans-serif}
+.vt-public p,.vt-public li,.vt-public small{color:#b8c4c9}
+.vt-public a{color:#dfc398}
+.vt-public a:focus-visible,.vt-public button:focus-visible,.vt-public input:focus-visible,.vt-public textarea:focus-visible,.vt-public select:focus-visible{outline:3px solid #dfc398;outline-offset:4px}
+.vt-public-header,.vt-public-footer{display:block;padding:0!important;background:#10151d;border-color:#36424c!important}
+.vt-public-header{position:sticky;top:0;z-index:30}
+.vt-public-shell{width:min(1360px,calc(100% - 112px));margin:auto;min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.vt-public-shell img{width:205px;height:auto;display:block}.vt-public-footer .vt-public-shell{padding:25px 0}.vt-public-footer img{width:136px}
+.vt-public-shell nav{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}.vt-public-shell nav a{color:#f3f5f5;text-decoration:none}.vt-public-shell nav a:hover{color:#dfc398}
+.vt-public main{scroll-margin-top:100px}.vt-public h1{font-weight:500;letter-spacing:-.045em;overflow-wrap:anywhere;text-wrap:balance}
+.vt-public .card,.vt-public .notice,.vt-public .callout,.vt-public .flag{background:#171f28;border-color:#36424c}.vt-public .notice,.vt-public .callout,.vt-public .flag{border-left-color:#dfc398}
+.vt-public input:not([type=checkbox]),.vt-public textarea,.vt-public select{background:#10151d;border-color:#68757f;color:#f3f5f5;border-radius:0}
+.vt-public button,.vt-public .button.primary{background:#dfc398;color:#10151d;border-color:#dfc398}
+.vt-public .skip{position:absolute;left:-10000px}.vt-public .skip:focus{left:10px;top:10px;z-index:100;background:#10151d;padding:12px}
+@media(max-width:760px){.vt-public-shell{width:calc(100% - 36px);min-height:66px;gap:12px;flex-wrap:wrap;padding:12px 0}.vt-public-shell img{width:142px}.vt-public-shell nav{gap:14px}.vt-public-footer .vt-public-shell{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
