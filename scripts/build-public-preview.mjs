@@ -4,16 +4,8 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const out = join(root, 'public-site');
-const pages = [
-  'index.html','about.html','technology.html','labs.html','v1.html',
-  'investors.html','collaborate.html','contact.html','privacy.html','terms.html',
-  'air.html','ground.html','skycourier.html','safety.html','research-hub.html','early-interest.html'
-];
-const assets = [
-  'favicon.svg','assets/veltaro-studio.css','assets/foundation.css','assets/corporate.css',
-  'assets/labs-refresh.css','assets/veltaro-public.css','assets/locale.js','assets/startup-language.js',
-  'assets/v1-concept.svg','brand/veltaro-original-wordmark-web.webp','brand/veltaro-original-artwork-web.webp'
-];
+const pages = ['index.html','privacy.html','terms.html'];
+const assets = ['favicon.svg','assets/robotics.css','assets/robotics.js','assets/r1-robotics-concept.svg','brand/veltaro-original-wordmark-web.webp','brand/veltaro-original-artwork-web.webp'];
 const permitted = new Set([...pages,...assets]);
 const htmls = new Map();
 for (const path of pages) {
