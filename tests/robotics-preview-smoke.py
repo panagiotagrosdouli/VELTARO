@@ -14,7 +14,8 @@ with sync_playwright() as p:
             page.on('pageerror', lambda e: errors.append(str(e)))
             page.on('request', lambda r: external.append(r.url) if r.url.startswith(('http:', 'https:')) else None)
             page.goto(path.as_uri())
-            assert page.locator('h1').inner_text() == 'Intelligence, made physical.'
+            assert page.locator('#main h1').count() == 1
+            assert page.locator('#main h1').inner_text() == 'Intelligence, made physical.'
             assert page.locator('img').count() == 3
             assert page.evaluate('Array.from(document.images).every(i=>i.complete && i.naturalWidth>0)')
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2')
@@ -23,7 +24,7 @@ with sync_playwright() as p:
                 assert page.locator('.menu').get_attribute('aria-expanded') == 'true'
             page.click('#language')
             assert page.locator('html').get_attribute('lang') == 'el'
-            assert 'Νοημοσύνη' in page.locator('h1').inner_text()
+            assert 'Νοημοσύνη' in page.locator('#main h1').inner_text()
             page.click('#language')
             assert page.locator('html').get_attribute('lang') == 'en'
             if width == 390:
