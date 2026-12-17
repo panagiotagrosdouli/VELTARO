@@ -4,3 +4,25 @@ body.venture-veltaro{--brand-accent:#dfc398;background:#10151d}.venture-veltaro 
 @media(max-width:850px){.corporate-header .corporate-inner{width:calc(100% - 36px);min-height:76px;gap:12px}.corporate-logo img{width:145px}.corporate-nav{gap:12px!important}.corporate-nav>a:not(.primary-link){display:none!important}.corporate-nav .primary-link{display:none!important}.corporate-nav summary{display:block!important}.startup-hero .wrap{grid-template-columns:1fr;gap:35px;width:calc(100% - 40px);padding:55px 0!important}.startup-hero{min-height:0!important}.startup-hero h1{font-size:clamp(43px,10vw,70px)!important}.hero-art{margin:0;width:100%;max-width:none;aspect-ratio:1.12}.startup-cards{grid-template-columns:1fr}.startup-section{padding:65px 0}.startup-section .section-top{display:block}.startup-section .section-top>p{margin-top:25px}.evidence-split{grid-template-columns:1fr;gap:25px}.startup-footer .startup-container{grid-template-columns:1fr 1fr}.startup-footer .startup-container>div:first-child{grid-column:1/-1}.milestone-row{grid-template-columns:30px 1fr}.milestone-row>span{grid-column:2}.corporate-nav .dropdown a{display:block!important}}
 
 .corporate-header,.startup-footer{width:100%!important;max-width:none!important}.corporate-nav a{text-decoration:none}
+
+/* Shared graphite and champagne palette. Preserve owner artwork. */
+body.venture-veltaro{--brand-accent:#dfc398;--accent:#dfc398;background:#10151d;color:#f3f5f5;font-family:Arial,system-ui,sans-serif}
+body.venture-veltaro .corporate-header,body.venture-veltaro .startup-footer{background:#10151d!important;border-color:#36424c!important}
+body.venture-veltaro .corporate-header{padding:0!important;position:sticky!important;top:0;z-index:50}
+body.venture-veltaro .corporate-header .corporate-inner{min-height:82px;width:min(1360px,calc(100% - 112px));gap:20px}
+body.venture-veltaro .corporate-logo img{width:205px;height:auto;max-width:100%;object-fit:contain}
+body.venture-veltaro .corporate-nav{flex-wrap:nowrap;gap:22px!important}
+body.venture-veltaro .corporate-nav .primary-link{background:#dfc398!important;color:#10151d!important;border-color:#dfc398!important;border-radius:0;font-weight:600!important;white-space:nowrap}
+body.venture-veltaro .corporate-nav button{border-color:#68757f;border-radius:0;min-height:44px}
+body.venture-veltaro .corporate-nav .dropdown{background:#171f28!important;border-color:#68757f!important;border-radius:0!important;max-height:calc(100dvh - 100px);overflow:auto}
+body.venture-veltaro .corporate-nav a:hover,body.venture-veltaro .corporate-nav summary:hover{color:#dfc398}
+body.venture-veltaro .corporate-nav .primary-link:hover{background:#f1d9b4!important;color:#10151d!important}
+body.venture-veltaro .startup-footer img{width:150px;height:auto;display:block}
+body.venture-veltaro .startup-footer a{color:#b8c4c9}
+body.venture-veltaro .startup-footer a:hover{color:#dfc398}
+body.venture-veltaro:not(.labs-premium) main h1{overflow-wrap:anywhere;text-wrap:balance}
+body.venture-veltaro:not(.labs-premium) main .grid article{background:#171f28;border:1px solid #36424c;border-radius:0}
+body.venture-veltaro:not(.labs-premium) main .button{border-radius:0}
+@media(max-width:1100px){body.venture-veltaro .corporate-header .corporate-inner{width:calc(100% - 48px);gap:14px}body.venture-veltaro .corporate-nav{gap:14px!important}body.venture-veltaro .corporate-logo img{width:175px}}
+@media(max-width:850px){body.venture-veltaro .corporate-header .corporate-inner{width:calc(100% - 36px);min-height:66px;gap:10px}body.venture-veltaro .corporate-logo img{width:142px}body.venture-veltaro .corporate-nav{gap:9px!important}body.venture-veltaro .corporate-nav .dropdown{right:0;width:min(250px,calc(100vw - 48px))}body.venture-veltaro .startup-footer .startup-container{gap:24px}}
+@media(max-width:360px){body.venture-veltaro .corporate-logo img{width:112px}body.venture-veltaro .corporate-nav summary{font-size:12px!important}body.venture-veltaro .corporate-nav button{padding:8px}}
