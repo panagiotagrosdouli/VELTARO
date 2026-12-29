@@ -39,11 +39,11 @@ for(const page of pages){
  check(/<meta\s+name=["']twitter:card["']\s+content=["']summary["']/i.test(html),page+' social card');
  }else if(page!=='contact.html')check(html.includes('name="robots" content="noindex,nofollow"'),page+' preview indexing disabled');
 }
-const css=read('assets/site.css'),testModule=read('assets/robot-test.mjs');
+const css=read('assets/site.css'),testModule=read('assets/robot-test.js');
 for(const path of ['privacy.html','terms.html'])check(home.includes('href="'+path+'"'),'homepage legal link '+path);
 for(const path of ['collaborate.html','early-interest.html','labs.html'])check(existsSync(resolve(root,path)),'retained research route '+path);
 for(const id of ['test','r1','vision','company','contact'])check(home.includes('id="'+id+'"'),'homepage section '+id);
-for(const path of ['assets/site.css','assets/site.js','assets/robot-test.mjs','assets/r1-studio.jpg','assets/r1-warehouse.jpg','assets/r1-detail.jpg','brand/wordmark-ink.svg'])check(home.includes('"'+path+'"')&&existsSync(resolve(root,path)),'site asset '+path);
+for(const path of ['assets/site.css','assets/site.js','assets/robot-test.js','assets/r1-studio.jpg','assets/r1-warehouse.jpg','assets/r1-detail.jpg','brand/wordmark-ink.svg'])check(home.includes('"'+path+'"')&&existsSync(resolve(root,path)),'site asset '+path);
 check(home.includes('δεν έχει κατασκευαστεί ακόμη')&&home.includes('has not been built yet'),'R1 is disclosed as not built, in both languages');
 check(home.includes('τρισδιάστατη απεικόνιση')&&home.includes('3D rendering'),'R1 image is labelled as a rendering');
 check(testModule.includes('days:250,share:.7')&&home.includes('250 ημέρες')&&home.includes('70%')&&home.includes('€7.000'),'robot test publishes its assumptions');
@@ -51,7 +51,7 @@ check(css.includes('prefers-reduced-motion:reduce'),'reduced motion preference')
 check(css.includes(':focus-visible'),'keyboard focus styling');
 check(css.includes('@media(max-width:860px)'),'mobile layout');
 check(!/<form\b/i.test(home),'homepage has no form');
-check(read('research-hub.html').includes('href="early-interest.html"'),'customer research route retained');
+check(read('v1.html').includes('href="early-interest.html"'),'customer research route retained');
 check(read('research-hub.html').includes('href="collaborate.html"'),'collaboration route retained');
 check(home.includes('name="viewport"'),'responsive viewport');
 check(!home.includes('VISION SYSTEM / 2070'),'no speculative milestone year');

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {robotTest,tripsForYes} from '../assets/robot-test.mjs';
+import {robotTest,tripsForYes} from '../assets/robot-test.js';
 const base={trips:120,minutes:2.5,shifts:1,wage:11,cost:60000};
 const one=robotTest(base);
 assert.equal(one.today,13750);assert.equal(one.net,2625);assert.equal(one.payback.toFixed(1),'22.9');assert.equal(one.verdict,'no');
