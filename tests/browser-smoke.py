@@ -25,12 +25,14 @@ try:
      assert not violations,(file.name,violations)
     results.append({"page":file.name,"width":width,"http":response.status})
   page.goto(f"http://127.0.0.1:{port}/")
+  assert page.locator('html').get_attribute('lang')=='el'
+  assert page.locator('#verdict').inner_text()=='Όχι.'
+  page.click('#language');assert page.locator('html').get_attribute('lang')=='en';assert page.locator('#verdict').inner_text()=='No.'
+  page.reload();assert page.locator('html').get_attribute('lang')=='en'
   page.click('#language');assert page.locator('html').get_attribute('lang')=='el'
-  page.reload();assert page.locator('html').get_attribute('lang')=='el'
-  page.click('#language');assert page.locator('html').get_attribute('lang')=='en'
-  assert page.locator('#robots .product-card').count()==3
-  assert page.locator('#core .core-grid').is_visible()
-  page.set_viewport_size({"width":390,"height":850});page.locator('.menu').click()
+  page.locator('#t-shifts').fill('3');page.locator('#t-wage').fill('20');assert page.locator('#verdict').inner_text()=='Ναι.'
+  page.goto(f"http://127.0.0.1:{port}/contact.html");assert 'Τεστ ρομπότ' in page.locator('#c-message').input_value()
+  page.goto(f"http://127.0.0.1:{port}/");page.set_viewport_size({"width":390,"height":850});page.locator('.menu').click()
   assert page.locator('.menu').get_attribute('aria-expanded')=='true'
   assert page.locator('#nav').is_visible()
   page.keyboard.press('Escape');assert not page.locator('#nav').is_visible()

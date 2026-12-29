@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {robotTest,tripsForYes} from '../assets/robot-test.mjs';
+const base={trips:120,minutes:2.5,shifts:1,wage:11,cost:60000};
+const one=robotTest(base);
+assert.equal(one.today,13750);assert.equal(one.net,2625);assert.equal(one.payback.toFixed(1),'22.9');assert.equal(one.verdict,'no');
+assert.equal(one.cartMonths.toFixed(1),'3.3');
+const two=robotTest({...base,shifts:2});
+assert.equal(two.payback.toFixed(1),'4.9');assert.equal(two.verdict,'maybe');
+assert.equal(robotTest({...base,trips:10}).payback,Infinity);
+assert.equal(tripsForYes(base),null);
+const dear={...base,shifts:2,wage:15},flip=tripsForYes(dear);assert.equal(robotTest({...dear,trips:flip}).verdict,'yes');assert.notEqual(robotTest({...dear,trips:flip-5}).verdict,'yes');
+assert.equal(robotTest({...base,trips:600}).robots,3);
+console.log('Robot test matches the sample study. "Yes" starts at '+flip+' trips per shift with two shifts at €15.');
