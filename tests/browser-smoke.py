@@ -28,7 +28,7 @@ try:
   page.click('#language');assert page.locator('html').get_attribute('lang')=='el'
   page.reload();assert page.locator('html').get_attribute('lang')=='el'
   page.click('#language');assert page.locator('html').get_attribute('lang')=='en'
-  assert page.locator('#robots .product').count()==5
+  assert page.locator('#robots .product-card').count()==3
   assert page.locator('#core .core-grid').is_visible()
   page.set_viewport_size({"width":390,"height":850});page.locator('.menu').click()
   assert page.locator('.menu').get_attribute('aria-expanded')=='true'

@@ -1,79 +1,124 @@
-# VELTARO business plan — founder review draft
+# VELTARO business plan
 
-## 1. Executive Summary
+29 December 2026 · Founder review draft · Replaces the 13 November draft
 
-VELTARO is an independent concept-stage venture. First product hypothesis: VELTARO LABS Preliminary Mobility Feasibility Research Brief; V1 remains long-term dual-architecture R&D. This plan is a founder review draft dated 13 November 2026. Incorporation, revenue, funding, staff and customer traction are unverified. Near-term objective: create reproducible evidence and validate a narrow customer problem before capital commitments.
+VELTARO is not yet a registered company. It has no revenue, clients, funding or staff. Prices and forecasts below are assumptions to test.
 
-## 2. Vision and Mission
+## 1. Summary
 
-Develop credible advanced mobility research with traceable assumptions, responsible safety boundaries and staged capital allocation.
+VELTARO starts by selling one thing: a short, supplier-neutral study that tells a warehouse or factory whether one repetitive transport task is worth automating. The service is VELTARO LABS. It needs almost no capital and one person can deliver it.
 
-## 3. Problem Definition
+The studies also decide the future of R1, the proposed mobile robot. R1 moves forward only if several clients share a measured problem that existing robots do not solve. V1, AIR, SKYCOURIER and GROUND remain long-term research with no spending.
 
-Mobility innovation teams, early engineering teams and research project managers may face costly uncertainty in early technology decisions, fragmented technical literature and architecture assumptions. Confirm whether this problem warrants an external desk brief.
+## 2. Problem
 
-## 4. Proposed Solution
+A company with staff walking the same route all day has four options: leave it alone, change the process, buy simpler equipment or bring in mobile robots. Equipment suppliers have a reason to recommend equipment. LABS tests whether smaller companies will pay for a neutral answer first. **This is a hypothesis. No interview has confirmed it.**
 
-VELTARO LABS Preliminary Mobility Feasibility Research Brief; V1 remains long-term dual-architecture R&D. Software prototypes demonstrate workflow only. No physical-product, regulated engineering or operational permission claim.
+## 3. Offer
 
-## 5. Product Portfolio
+**LABS automation study.** One transport task, one site.
 
-LABS first prospective commercial workstream. V1 flagship research; AIR aviation, SKYCOURIER aerial logistics and GROUND delivery/mobility remain concepts. Separate each mission and risk boundary.
+- One visit to count and time the task
+- Current yearly cost
+- Comparison of doing nothing, process change, simpler equipment and mobile robots
+- Payback, risks and questions for suppliers
+- Report of about six pages and a closing call
 
-## 6. Market Research
+Not included: machine safety assessment, engineering sign-off, certification, installation or legal advice. LABS takes no supplier commission. A worked example is at `labs-sample.html`.
 
-Use the dated source register below. Official EASA and EU frameworks show distinct road and aircraft approval questions. Public competitor pages establish research categories, not validated V1 demand. TAM/SAM/SOM: TBD. Obtain segment counts, procurement budgets, interview records and bottom-up reachable account estimates before quoting market size.
+| Product | Price to test | Limit |
+| --- | ---: | --- |
+| Pilot study | €450 | First three clients, in exchange for detailed feedback |
+| Full study | €1,200 | From the fourth client |
 
-## 7. Customer Segments
+VAT treatment must be confirmed with an accountant.
 
-Mobility innovation teams, early engineering teams and research project managers. Buyer, budget owner, operator and affected user may differ. Accessibility and privacy stakeholders must participate. No customer segment is validated.
+## 4. Customers
 
-## 8. Competitor Analysis
+First segment: third-party logistics firms, food producers and light manufacturers in northern Greece. The region is an assumption and should follow where the founder can travel cheaply. The person to reach is the operations, warehouse or plant manager.
 
-Joby is an aviation landscape example; PAL-V illustrates a different road/air concept. Neither validates V1 economics or certification. LABS alternatives include internal engineering staff, university research/transfer groups such as DLR and established specialist consultancies. This is a preliminary landscape, not an exhaustive competitive or pricing study. Compare competence, evidence review, scope and turnaround using actual quotations before positioning against them.
+Two signs that companies there are investing:
 
-## 9. Business Model
+- Raben opened a 4,000 m² cross-dock site in Sindos in 2026 and describes a 15,000 m² second phase ([Raben](https://greece.raben-group.com/nea/news-details/neo-kentro-logistics-4000-tm-sti-sindo-i-raben-greece-enischyei-tin-paroysia-tis-sti-thessaloniki)).
+- Kolios plans an expansion of about €85 million in Kilkis with robotic systems and automated warehouses ([Makedonika Nea](https://www.makedonikanea.gr/arthrografia/kilkis-i-biomihaniki-endohora-tis-thessalonikis-se-trohia-neon-ependyseon)).
 
-Test a fixed-scope LABS desk brief first. Intake → competency/conflict screening → scope/contract → public-source research → evidence and uncertainty register → qualified review → export → customer acceptance. Price by bounded effort only after interviews and legal trading review. V1/AIR/SKYCOURIER/GROUND consume research capital; no vehicle revenue is included in the planning base case.
+Neither has been contacted. Market size is unknown.
 
-## 10. Go-to-Market Strategy
+## 5. Alternatives
 
-First 30 days: create consent-based interview list; define five problem questions and evidence criteria. Days 31–60: seek founder-authorized interviews and record current workaround, procurement requirements, objections and willingness-to-pay. Days 61–90: decide whether to stop, narrow scope or pursue a legal, supervised pilot. Interview targets are targets, never reported as completed. No outreach was sent by this work.
+| Alternative | Why a client may prefer it | Where LABS can win |
+| --- | --- | --- |
+| Robot suppliers in Greece, such as [Mobile Technology](https://www.mt.com.gr/solution/agilox-amr/), [ICS](https://www.ics.gr/locus-robotics) and [STAMH](https://stamh.com/gr/agv-amr-and-acr-autonoma-rompot) | Equipment, installation and support from one place | Neutral comparison that includes not buying |
+| Large consultancies | Reputation and wider scope | Small, fixed scope and price |
+| Doing it internally | No fee and good local knowledge | Independent measurement and a finished report |
 
-## 11. Technical Development Roadmap
+The main commercial risk is that a supplier offers its own assessment for free. Ask about this in every interview.
 
-LABS gate: reproducible sample, evidence review and scope competence. V1 gate: common lawful mission and comparable uncertainty inputs for VTOL and folding fixed wing. Both remain HOLD. Close pack-level mass, usable energy, peak power/thermal constraints, conversion hazards and infrastructure permissions before any architecture selection. Software arithmetic cannot authorize flights or establish airworthiness.
+## 6. Getting the first clients
 
-## 12. Operations
+1. Contact 15 companies, one by one, by phone or a personal message.
+2. Hold five problem interviews before pushing for a sale.
+3. Offer the pilot only where a task is frequent, measurable and owned by someone with a budget.
+4. Sign a written scope, then register the business and invoice as the accountant advises.
 
-Founder is decision owner, not proof of a staffed company. Assign software reviewer, engineering safety reviewer, privacy reviewer and finance/accounting reviewer before release. Maintain source/claim register and reviewed pull requests. No public client information in repository. Local tools are internal prototypes; external hosting/auth/storage require a separate privacy and security design.
+**Stop rule.** If 15 contacts and five interviews produce no pilot, change the problem or the segment before spending more.
 
-## 13. Funding Requirements
+## 7. Delivery
 
-Use financial-model.xlsx to estimate a gate-bounded cash requirement. No actual investment ask or valuation is justified yet. Obtain written engineering, hardware, legal and insurance quotes; confirm hiring capacity and taxes. EIC Accelerator is a public research lead only; eligibility, live call deadlines, legal status and co-financing remain unverified.
+The founder does the measuring, analysis and report. A qualified specialist checks any technical claim outside the founder's competence. Staff are never filmed and are not named in the report.
 
-## 14. Financial Model
+| Step | Target time |
+| --- | --- |
+| Call and written scope | Week 1 |
+| Site visit | Week 2 |
+| Report and closing call | Week 3 |
 
-Editable workbook contains 36-month low/base/high assumptions, monthly costs, hypothetical receipts, gross margin, cash, runway flag, break-even and funding gap. Every entered number is an unquoted planning assumption, not a verified expense or forecast. Base receipts are zero. Hardware feasibility and specialist review are scoped allowances, not a complete vehicle/robot development budget. VAT, financing, depreciation and corporate tax are excluded pending accountant input.
+## 8. Roadmap
 
-## 15. Risks
+| Gate | Evidence needed | What it unlocks |
+| --- | --- | --- |
+| A | One signed pilot | Business registration |
+| B | Three delivered pilots with feedback | Full price of €1,200 |
+| C | Three clients with the same unsolved, measured task | R1 requirements and simulation |
+| D | A site willing to host a test, plus funding and a safety specialist | R1 prototype |
 
-Principal risks: no demonstrated buyer need, insufficient qualified delivery capacity, inaccurate technical assumptions, privacy and image rights, unclear IP ownership, legal trading ability and capital shortfall. Road/air conversion, loss of lift, energy thermal limits, certification uncertainty and infrastructure access require qualified review.
+V1 stays on HOLD for both architectures. Its engineering files remain in the repository.
 
-## 16. Milestones
+## 9. Money
 
-M1 (0–30 days target): reproduce repository tests and review scope. M2 (31–60): complete missing engineering integrations or bounded LABS delivery rehearsal. M3 (61–90): independently review evidence, costs and discovery findings. M4: founder decides continuation using measured gate evidence. These windows are planning targets, not delivery promises. See READINESS.md for actual status.
+The sheet **LABS first 12m** in `financial-model.xlsx` holds the working numbers. They exclude founder pay, VAT, income tax and tax prepayment.
 
-## 17. Evidence and Source References
+| Scenario, 12 months | Studies | Receipts | Costs | Cash at month 12 |
+| --- | ---: | ---: | ---: | ---: |
+| Register, then sell nothing | 0 | €0 | €2,245 | −€2,245 |
+| Slow | 6 | €4,950 | €2,905 | €2,045 |
+| Target | 13 | €13,350 | €4,025 | €9,325 |
 
-- **EASA-VTOL**: https://www.easa.europa.eu/en/document-library/product-certification-consultations/special-condition-vtol — accessed 2026-11-13; publication date TBD (undated or not extracted); FETCHED_PRIMARY_SOURCE_NOT_INDEPENDENTLY_VALIDATED. Powered-lift certification research; applicability unresolved
-- **EU-ROAD**: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R0858 — accessed 2026-11-13; publication date TBD (undated or not extracted); CONTENT_UNVERIFIED_CHALLENGE_OR_REDIRECT. EU motor vehicle type-approval framework; 30 May 2018
-- **EASA-UAS**: https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone — accessed 2026-11-13; publication date TBD (undated or not extracted); FETCHED_PRIMARY_SOURCE_NOT_INDEPENDENTLY_VALIDATED. Operational categories do not grant a particular mission permission
-- **EU-GDPR**: https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng — accessed 2026-11-13; publication date TBD (undated or not extracted); CONTENT_UNVERIFIED_CHALLENGE_OR_REDIRECT. GDPR primary legal text; 27 April 2016
-- **EIC**: https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en — accessed 2026-11-13; publication date TBD (undated or not extracted); FETCHED_PRIMARY_SOURCE_NOT_INDEPENDENTLY_VALIDATED. Public funding programme; live call terms and eligibility must be checked
-- **EUIPO**: https://www.euipo.europa.eu/en/search-ip — accessed 2026-11-13; publication date TBD (undated or not extracted); UNVERIFIED. Trademark search entry point; no clearance performed
-- **DLR**: https://www.dlr.de/en/research-and-transfer — accessed 2026-11-13; publication date TBD (undated or not extracted); FETCHED_PRIMARY_SOURCE_NOT_INDEPENDENTLY_VALIDATED. Research/transfer landscape; no commercial pricing or availability inferred
-- **JOBY**: https://www.jobyaviation.com/ — accessed 2026-11-13; publication date TBD (undated or not extracted); FETCHED_PRIMARY_SOURCE_NOT_INDEPENDENTLY_VALIDATED. Aviation competitor source; claims require dated primary disclosures
-- **PALV**: https://www.pal-v.com/ — accessed 2026-11-13; publication date TBD (undated or not extracted); FETCHED_PRIMARY_SOURCE_NOT_INDEPENDENTLY_VALIDATED. Road/air mobility competitor; not evidence V1 is feasible
+Fixed costs are about €220 a month after registration. Of that, €150.46 is the 2026 e-EFKA contribution for new professionals ([Taxheaven](https://www.taxheaven.gr/news/72711/)); the accountant and software amounts are assumptions. One full study roughly every five months covers them. Paying the founder €1,000 a month as well needs about 1.2 full studies a month.
 
-Repository baseline audit and test evidence accompany this plan. Source status and numerical assumptions must remain attached to any pitch.
+The older Low, Base and High sheets describe a later stage with paid R&D. They are not the current plan.
+
+## 10. Company and funding
+
+Register when the first client has agreed in writing, unless a grant requires a different order. Compare a sole trader with a single-member IKE with an accountant. The e-YMS filing for an IKE lists a one-off cost of €18 ([Mitos](https://mitos.gov.gr/index.php/ΔΔ:Σύσταση_Ιδιωτικής_Κεφαλαιουχικής_Εταιρείας_μέσω_της_Υπηρεσίας_μίας_Στάσης)), but yearly running costs matter more.
+
+DYPA has a €17,500 grant for registered unemployed people aged 18 to 29 who are not in work, education or training. A new application round has not been announced ([Reporter](https://www.reporter.gr/eidhseis/epicheirhseis/694484-dypa-epidotisi-17-500-evro-se-3-850-neous-gia-ti-dimiourgia-epixeirisis)). Check eligibility **before** registering, because starting early may affect it.
+
+No investment is being sought. There is no evidence yet that would support a valuation.
+
+## 11. Main risks
+
+| Risk | Response |
+| --- | --- |
+| Nobody pays for the study | Stop rule after 15 contacts and five interviews |
+| Suppliers assess for free | Sell neutrality; ask about it in interviews |
+| Wrong recommendation | State measurements and assumptions; specialist check; no safety sign-off |
+| Personal data and confidentiality | No filming, minimal data, written terms |
+| Too many projects | No spending on V1, AIR, SKYCOURIER or GROUND |
+| Brand conflict | Trademark and domain search before paid advertising |
+
+## 12. Next 90 days
+
+- **Days 1–30:** publish the site, test the contact form, contact 15 companies, hold five interviews.
+- **Days 31–60:** sign and deliver the first pilot.
+- **Days 61–90:** deliver two more pilots, then decide whether to raise the price, change the segment or stop.

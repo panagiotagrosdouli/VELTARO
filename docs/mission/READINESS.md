@@ -1,4 +1,10 @@
 # VELTARO — readiness and reproducible checkpoint
+
+## Update, 29 December 2026
+LABS now means supplier-neutral automation studies for warehouses and factories. R1 follows only on client evidence; V1 stays on HOLD. This replaces the mobility-brief direction in the November text below. The business plan has 12 sections, the deck 11 slides, and the workbook a new "LABS first 12m" sheet. The contact page has its own form and an email fallback; FormSubmit delivery is still untested. The privacy notice now describes the active forms but still needs legal review.
+
+`scripts/build-offline-robotics-preview.mjs` and `tests/robotics-preview-smoke.py` already failed before this change and still need repair.
+
 13 November 2026 · Founder review release · This is a substantial foundation increment, not completion of the entire master mission.
 
 ## IMPLEMENTED

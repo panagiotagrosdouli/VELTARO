@@ -1,6 +1,6 @@
 # VELTARO
 
-VELTARO is an independent, concept-stage exploration of premium road-and-air mobility. The public website presents research questions and design concepts; it does not offer a functioning vehicle, certified aircraft, sales, reservations, or validated performance.
+VELTARO is an independent, concept-stage robotics venture. It starts with VELTARO LABS, supplier-neutral automation studies for warehouses and factories. R1, a proposed mobile robot, follows only on client evidence, and V1 road-and-air mobility stays long-term research. The website does not offer a functioning vehicle, certified aircraft, sales, reservations, or validated performance.
 
 ## Development status
 
@@ -8,10 +8,10 @@ The site is a static HTML/CSS/JavaScript project. GitHub Pages serves the public
 
 ## Repository map
 
-- `index.html` — homepage and general contact form, linking to the LABS exploration page.
+- `index.html` — homepage. `contact.html` — contact form and email.
 - `early-interest.html` — non-binding customer discovery form.
 - `collaborate.html` — concept-stage research and collaboration overview.
-- `labs.html` — proposed first commercial LABS research offer and V1 long-term distinction (not yet a live paid service).
+- `labs.html` — proposed LABS automation study. `labs-sample.html` — worked sample with invented numbers.
 - `cockpit-concept.html` — illustrative, non-operational cockpit interface.
 - `v1-evidence-dashboard.html` — noindex, read-only engineering evidence index.
 - `privacy.html` — provisional form-data notice; not a final legal policy.
